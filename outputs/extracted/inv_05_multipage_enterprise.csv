@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+,,,CES-ENT-2026-504,2026-03-12,2026-04-11,Godavari Textiles Ltd,36AAACG1122H1Z3,INR,700000.0,20000.0,,,122400.0,122400.0,802400.0,Net 30,35

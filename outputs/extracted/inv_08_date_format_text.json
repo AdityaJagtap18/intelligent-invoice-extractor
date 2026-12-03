@@ -1,0 +1,35 @@
+{
+  "vendor_name": null,
+  "vendor_address": null,
+  "vendor_gstin": null,
+  "invoice_number": "FY26-27/BLR/0482",
+  "invoice_date": "2026-05-05",
+  "due_date": "2026-06-04",
+  "customer_name": "Cauvery Dairy Foods",
+  "customer_gstin": "29AAACC9012B1Z8",
+  "currency": "INR",
+  "subtotal": "100000.0",
+  "discount": null,
+  "cgst": "9000.0",
+  "sgst": "9000.0",
+  "igst": null,
+  "total_tax": "18000.0",
+  "grand_total": "118000.0",
+  "payment_terms": "Net 30",
+  "line_items": [
+    {
+      "description": "BI Dashboard Implementation",
+      "quantity": "1",
+      "unit_price": "75000.0",
+      "tax_rate": "18",
+      "amount": "75000.0"
+    },
+    {
+      "description": "SQL Warehouse Optimization",
+      "quantity": "1",
+      "unit_price": "25000.0",
+      "tax_rate": "18",
+      "amount": "25000.0"
+    }
+  ]
+}

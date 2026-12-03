@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+,,,SCT/2026/0142,2026-02-05,2026-03-07,Narmada FinTech Ltd,27AAACN8821K1Z2,INR,65000.0,,5850.0,5850.0,,11700.0,76700.0,Net 30,3

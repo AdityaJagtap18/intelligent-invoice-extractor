@@ -1,0 +1,266 @@
+{
+  "vendor_name": null,
+  "vendor_address": null,
+  "vendor_gstin": null,
+  "invoice_number": "CES-ENT-2026-504",
+  "invoice_date": "2026-03-12",
+  "due_date": "2026-04-11",
+  "customer_name": "Godavari Textiles Ltd",
+  "customer_gstin": "36AAACG1122H1Z3",
+  "currency": "INR",
+  "subtotal": "700000.0",
+  "discount": "20000.0",
+  "cgst": null,
+  "sgst": null,
+  "igst": "122400.0",
+  "total_tax": "122400.0",
+  "grand_total": "802400.0",
+  "payment_terms": "Net 30",
+  "line_items": [
+    {
+      "description": "Enterprise Module #1 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #2 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #3 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #4 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #5 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #6 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #7 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #8 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #9 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #10 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #11 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #12 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #13 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #14 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #15 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #16 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #17 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #18 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #19 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #20 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #21 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #22 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #23 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #24 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #25 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #26 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #27 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #28 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #29 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #30 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #31 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #32 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #33 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #34 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Enterprise Module #35 Annual Seat",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    }
+  ]
+}

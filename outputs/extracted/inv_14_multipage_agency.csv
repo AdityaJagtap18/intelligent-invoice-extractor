@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+Marine Drive Creative Studio,"Nariman Point, Mumbai 400021",27AAACM9090R1Z3,MDCS-26-778,2026-08-01,2026-08-31,Konkan Resorts Ltd,27AAACK4455S1Z6,INR,320000.0,,28800.0,28800.0,,57600.0,377600.0,Net 30,32

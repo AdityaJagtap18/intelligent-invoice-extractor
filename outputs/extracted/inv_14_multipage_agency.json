@@ -1,0 +1,245 @@
+{
+  "vendor_name": "Marine Drive Creative Studio",
+  "vendor_address": "Nariman Point, Mumbai 400021",
+  "vendor_gstin": "27AAACM9090R1Z3",
+  "invoice_number": "MDCS-26-778",
+  "invoice_date": "2026-08-01",
+  "due_date": "2026-08-31",
+  "customer_name": "Konkan Resorts Ltd",
+  "customer_gstin": "27AAACK4455S1Z6",
+  "currency": "INR",
+  "subtotal": "320000.0",
+  "discount": null,
+  "cgst": "28800.0",
+  "sgst": "28800.0",
+  "igst": null,
+  "total_tax": "57600.0",
+  "grand_total": "377600.0",
+  "payment_terms": "Net 30",
+  "line_items": [
+    {
+      "description": "Campaign Deliverable Phase 1",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 2",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 3",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 4",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 5",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 6",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 7",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 8",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 9",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 10",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 11",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 12",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 13",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 14",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 15",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 16",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 17",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 18",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 19",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 20",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 21",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 22",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 23",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 24",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 25",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 26",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 27",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 28",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 29",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 30",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 31",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    },
+    {
+      "description": "Campaign Deliverable Phase 32",
+      "quantity": "1",
+      "unit_price": "10000.0",
+      "tax_rate": "18",
+      "amount": "10000.0"
+    }
+  ]
+}

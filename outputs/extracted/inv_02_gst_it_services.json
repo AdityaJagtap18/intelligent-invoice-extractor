@@ -1,0 +1,42 @@
+{
+  "vendor_name": null,
+  "vendor_address": null,
+  "vendor_gstin": null,
+  "invoice_number": "SCT/2026/0142",
+  "invoice_date": "2026-02-05",
+  "due_date": "2026-03-07",
+  "customer_name": "Narmada FinTech Ltd",
+  "customer_gstin": "27AAACN8821K1Z2",
+  "currency": "INR",
+  "subtotal": "65000.0",
+  "discount": null,
+  "cgst": "5850.0",
+  "sgst": "5850.0",
+  "igst": null,
+  "total_tax": "11700.0",
+  "grand_total": "76700.0",
+  "payment_terms": "Net 30",
+  "line_items": [
+    {
+      "description": "Managed Kubernetes Cluster",
+      "quantity": "2",
+      "unit_price": "18000.0",
+      "tax_rate": "18",
+      "amount": "36000.0"
+    },
+    {
+      "description": "PostgreSQL HA Hosting",
+      "quantity": "1",
+      "unit_price": "14000.0",
+      "tax_rate": "18",
+      "amount": "14000.0"
+    },
+    {
+      "description": "24x7 DevOps Support",
+      "quantity": "10",
+      "unit_price": "1500.0",
+      "tax_rate": "18",
+      "amount": "15000.0"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "vendor_name": "Chambal Steel & Fasteners",
+  "vendor_address": "Industrial Area, Indore 452010",
+  "vendor_gstin": "23AAACC4123K1Z5",
+  "invoice_number": "CSF-26-440",
+  "invoice_date": "2026-07-03",
+  "due_date": "2026-08-02",
+  "customer_name": "Narmada Agro Equipments",
+  "customer_gstin": "23AAACN2211P1Z2",
+  "currency": "INR",
+  "subtotal": "66000.0",
+  "discount": "6000.0",
+  "cgst": "5400.0",
+  "sgst": "5400.0",
+  "igst": null,
+  "total_tax": "10800.0",
+  "grand_total": "70800.0",
+  "payment_terms": "30 Days",
+  "line_items": [
+    {
+      "description": "SS304 Hex Bolts M12 (Box of 100)",
+      "quantity": "15",
+      "unit_price": "1200.0",
+      "tax_rate": "18",
+      "amount": "18000.0"
+    },
+    {
+      "description": "MS Angle Iron 50x50x6mm (6m)",
+      "quantity": "20",
+      "unit_price": "2100.0",
+      "tax_rate": "18",
+      "amount": "42000.0"
+    },
+    {
+      "description": "Welding Electrodes 3.15mm",
+      "quantity": "10",
+      "unit_price": "600.0",
+      "tax_rate": "18",
+      "amount": "6000.0"
+    }
+  ]
+}

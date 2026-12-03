@@ -1,0 +1,42 @@
+{
+  "vendor_name": null,
+  "vendor_address": null,
+  "vendor_gstin": null,
+  "invoice_number": "CMD/2026/1190",
+  "invoice_date": "2026-07-20",
+  "due_date": "2026-08-19",
+  "customer_name": "Sunrise Specialty Clinic",
+  "customer_gstin": "36AAACS7711M1Z8",
+  "currency": "INR",
+  "subtotal": "50000.0",
+  "discount": null,
+  "cgst": "1250.0",
+  "sgst": "1250.0",
+  "igst": null,
+  "total_tax": "2500.0",
+  "grand_total": "52500.0",
+  "payment_terms": "Net 30",
+  "line_items": [
+    {
+      "description": "Surgical Nitrile Gloves (Box 100)",
+      "quantity": "50",
+      "unit_price": "400.0",
+      "tax_rate": "5",
+      "amount": "20000.0"
+    },
+    {
+      "description": "Digital Blood Pressure Monitor",
+      "quantity": "10",
+      "unit_price": "2200.0",
+      "tax_rate": "5",
+      "amount": "22000.0"
+    },
+    {
+      "description": "Pulse Oximeter Fingertip",
+      "quantity": "16",
+      "unit_price": "500.0",
+      "tax_rate": "5",
+      "amount": "8000.0"
+    }
+  ]
+}

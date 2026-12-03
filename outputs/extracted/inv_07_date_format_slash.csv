@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+Hooghly Packaging Industries,"Salt Lake Sector V, Kolkata 700091",19AAACH6543Q1Z2,HPI/26-27/091,2026-04-14,,Brahmaputra Tea Co,,INR,20500.0,,,,2460.0,2460.0,22960.0,Due on Receipt,2

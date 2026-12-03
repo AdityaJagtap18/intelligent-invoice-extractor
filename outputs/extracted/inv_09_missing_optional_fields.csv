@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+Mahanadi Stationery Mart,,,MSM-1092,2026-05-19,,Kalinga Public School,,INR,13600.0,,,,,,13600.0,,2

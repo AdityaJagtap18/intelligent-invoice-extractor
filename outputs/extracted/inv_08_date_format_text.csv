@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+,,,FY26-27/BLR/0482,2026-05-05,2026-06-04,Cauvery Dairy Foods,29AAACC9012B1Z8,INR,100000.0,,9000.0,9000.0,,18000.0,118000.0,Net 30,2

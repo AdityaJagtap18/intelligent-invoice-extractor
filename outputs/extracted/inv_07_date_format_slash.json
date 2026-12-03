@@ -1,0 +1,35 @@
+{
+  "vendor_name": "Hooghly Packaging Industries",
+  "vendor_address": "Salt Lake Sector V, Kolkata 700091",
+  "vendor_gstin": "19AAACH6543Q1Z2",
+  "invoice_number": "HPI/26-27/091",
+  "invoice_date": "2026-04-14",
+  "due_date": null,
+  "customer_name": "Brahmaputra Tea Co",
+  "customer_gstin": null,
+  "currency": "INR",
+  "subtotal": "20500.0",
+  "discount": null,
+  "cgst": null,
+  "sgst": null,
+  "igst": "2460.0",
+  "total_tax": "2460.0",
+  "grand_total": "22960.0",
+  "payment_terms": "Due on Receipt",
+  "line_items": [
+    {
+      "description": "Corrugated Boxes 5-Ply",
+      "quantity": "500",
+      "unit_price": "32.0",
+      "tax_rate": "12",
+      "amount": "16000.0"
+    },
+    {
+      "description": "BOPP Packing Tape Rolls",
+      "quantity": "100",
+      "unit_price": "45.0",
+      "tax_rate": "12",
+      "amount": "4500.0"
+    }
+  ]
+}

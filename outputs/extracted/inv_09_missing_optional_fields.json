@@ -1,0 +1,35 @@
+{
+  "vendor_name": "Mahanadi Stationery Mart",
+  "vendor_address": null,
+  "vendor_gstin": null,
+  "invoice_number": "MSM-1092",
+  "invoice_date": "2026-05-19",
+  "due_date": null,
+  "customer_name": "Kalinga Public School",
+  "customer_gstin": null,
+  "currency": "INR",
+  "subtotal": "13600.0",
+  "discount": null,
+  "cgst": null,
+  "sgst": null,
+  "igst": null,
+  "total_tax": null,
+  "grand_total": "13600.0",
+  "payment_terms": null,
+  "line_items": [
+    {
+      "description": "A4 Copier Paper 75GSM (Ream)",
+      "quantity": "40",
+      "unit_price": "260.0",
+      "tax_rate": null,
+      "amount": "10400.0"
+    },
+    {
+      "description": "Whiteboard Markers Box",
+      "quantity": "10",
+      "unit_price": "320.0",
+      "tax_rate": null,
+      "amount": "3200.0"
+    }
+  ]
+}

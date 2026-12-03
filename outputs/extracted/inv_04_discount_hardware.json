@@ -1,0 +1,42 @@
+{
+  "vendor_name": "Vindhya Office Systems",
+  "vendor_address": "42 Nehru Place, New Delhi 110019",
+  "vendor_gstin": "07AAACV3210D1Z9",
+  "invoice_number": "VOS/26/331",
+  "invoice_date": "2026-03-01",
+  "due_date": "2026-03-16",
+  "customer_name": "Aravalli Legal LLP",
+  "customer_gstin": "07AABFA9012L1Z4",
+  "currency": "INR",
+  "subtotal": "225000.0",
+  "discount": "15000.0",
+  "cgst": "18900.0",
+  "sgst": "18900.0",
+  "igst": null,
+  "total_tax": "37800.0",
+  "grand_total": "247800.0",
+  "payment_terms": "Net 15",
+  "line_items": [
+    {
+      "description": "Business Laptop 14-inch",
+      "quantity": "3",
+      "unit_price": "55000.0",
+      "tax_rate": "18",
+      "amount": "165000.0"
+    },
+    {
+      "description": "USB-C Docking Station",
+      "quantity": "3",
+      "unit_price": "8000.0",
+      "tax_rate": "18",
+      "amount": "24000.0"
+    },
+    {
+      "description": "27-inch IPS Monitor",
+      "quantity": "2",
+      "unit_price": "18000.0",
+      "tax_rate": "18",
+      "amount": "36000.0"
+    }
+  ]
+}

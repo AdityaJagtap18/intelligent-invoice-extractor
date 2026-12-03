@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+Jhelum Textile Traders,"Residency Road, Srinagar 190001",01AAACJ3322K1Z9,JTT/26/054,2026-08-18,2026-09-17,Himalayan Boutique,,INR,60000.0,5000.0,,,2750.0,2750.0,57750.0,Net 30,2

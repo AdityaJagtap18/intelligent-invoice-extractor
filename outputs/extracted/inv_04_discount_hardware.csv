@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+Vindhya Office Systems,"42 Nehru Place, New Delhi 110019",07AAACV3210D1Z9,VOS/26/331,2026-03-01,2026-03-16,Aravalli Legal LLP,07AABFA9012L1Z4,INR,225000.0,15000.0,18900.0,18900.0,,37800.0,247800.0,Net 15,3

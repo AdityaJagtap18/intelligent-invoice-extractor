@@ -1,0 +1,17 @@
+{
+  "schema_valid": true,
+  "business_valid": true,
+  "schema_errors": [],
+  "business_failures": [],
+  "missing_fields": [],
+  "warnings": [],
+  "reconciliation": {
+    "line_items_sum": "225000.0",
+    "stated_subtotal": "225000.0",
+    "line_items_vs_subtotal_diff": "0.0",
+    "expected_grand_total": "247800.0",
+    "stated_grand_total": "247800.0",
+    "grand_total_diff": "0.0",
+    "reconciled": true
+  }
+}

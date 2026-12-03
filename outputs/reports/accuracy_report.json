@@ -1,0 +1,939 @@
+{
+  "monetary_tolerance": "0.05",
+  "invoices_evaluated": 15,
+  "total_fields_evaluated": 120,
+  "correct_fields": 108,
+  "incorrect_fields": 0,
+  "missing_fields": 12,
+  "overall_accuracy_pct": 90.0,
+  "field_level_accuracy": {
+    "vendor_name": {
+      "total": 15,
+      "correct": 9,
+      "incorrect": 0,
+      "missing": 6,
+      "accuracy_pct": 60.0
+    },
+    "invoice_number": {
+      "total": 15,
+      "correct": 15,
+      "incorrect": 0,
+      "missing": 0,
+      "accuracy_pct": 100.0
+    },
+    "invoice_date": {
+      "total": 15,
+      "correct": 15,
+      "incorrect": 0,
+      "missing": 0,
+      "accuracy_pct": 100.0
+    },
+    "vendor_gstin": {
+      "total": 15,
+      "correct": 9,
+      "incorrect": 0,
+      "missing": 6,
+      "accuracy_pct": 60.0
+    },
+    "subtotal": {
+      "total": 15,
+      "correct": 15,
+      "incorrect": 0,
+      "missing": 0,
+      "accuracy_pct": 100.0
+    },
+    "total_tax": {
+      "total": 15,
+      "correct": 15,
+      "incorrect": 0,
+      "missing": 0,
+      "accuracy_pct": 100.0
+    },
+    "grand_total": {
+      "total": 15,
+      "correct": 15,
+      "incorrect": 0,
+      "missing": 0,
+      "accuracy_pct": 100.0
+    },
+    "currency": {
+      "total": 15,
+      "correct": 15,
+      "incorrect": 0,
+      "missing": 0,
+      "accuracy_pct": 100.0
+    }
+  },
+  "per_invoice": [
+    {
+      "invoice_id": "inv_01_simple_consulting",
+      "total_fields": 8,
+      "correct_fields": 8,
+      "incorrect_fields": 0,
+      "missing_fields": 0,
+      "accuracy": 100.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Kaveri Advisory Services",
+          "extracted": "Kaveri Advisory Services",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "KAS-2026-001",
+          "extracted": "KAS-2026-001",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-01-10",
+          "extracted": "2026-01-10",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": null,
+          "extracted": null,
+          "status": "correct"
+        },
+        {
+          "field": "subtotal",
+          "expected": 45000.0,
+          "extracted": "45000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": null,
+          "extracted": null,
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 45000.0,
+          "extracted": "45000.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_02_gst_it_services",
+      "total_fields": 8,
+      "correct_fields": 6,
+      "incorrect_fields": 0,
+      "missing_fields": 2,
+      "accuracy": 75.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Sahyadri Cloud Technologies Pvt Ltd",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "SCT/2026/0142",
+          "extracted": "SCT/2026/0142",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-02-05",
+          "extracted": "2026-02-05",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "27AABCS1429B1Z5",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "subtotal",
+          "expected": 65000.0,
+          "extracted": "65000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 11700.0,
+          "extracted": "11700.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 76700.0,
+          "extracted": "76700.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_03_igst_interstate",
+      "total_fields": 8,
+      "correct_fields": 6,
+      "incorrect_fields": 0,
+      "missing_fields": 2,
+      "accuracy": 75.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Indus Data Systems Pvt Ltd",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "IDS-IGST-26-089",
+          "extracted": "IDS-IGST-26-089",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-02-18",
+          "extracted": "2026-02-18",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "09AAACI4412M1Z8",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "subtotal",
+          "expected": 120000.0,
+          "extracted": "120000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 21600.0,
+          "extracted": "21600.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 141600.0,
+          "extracted": "141600.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_04_discount_hardware",
+      "total_fields": 8,
+      "correct_fields": 8,
+      "incorrect_fields": 0,
+      "missing_fields": 0,
+      "accuracy": 100.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Vindhya Office Systems",
+          "extracted": "Vindhya Office Systems",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "VOS/26/331",
+          "extracted": "VOS/26/331",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-03-01",
+          "extracted": "2026-03-01",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "07AAACV3210D1Z9",
+          "extracted": "07AAACV3210D1Z9",
+          "status": "correct"
+        },
+        {
+          "field": "subtotal",
+          "expected": 225000.0,
+          "extracted": "225000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 37800.0,
+          "extracted": "37800.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 247800.0,
+          "extracted": "247800.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_05_multipage_enterprise",
+      "total_fields": 8,
+      "correct_fields": 6,
+      "incorrect_fields": 0,
+      "missing_fields": 2,
+      "accuracy": 75.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Coromandel Enterprise Software Ltd",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "CES-ENT-2026-504",
+          "extracted": "CES-ENT-2026-504",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-03-12",
+          "extracted": "2026-03-12",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "33AAACC7788E1Z6",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "subtotal",
+          "expected": 700000.0,
+          "extracted": "700000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 122400.0,
+          "extracted": "122400.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 802400.0,
+          "extracted": "802400.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_06_low_quality_scan",
+      "total_fields": 8,
+      "correct_fields": 8,
+      "incorrect_fields": 0,
+      "missing_fields": 0,
+      "accuracy": 100.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Konkan Precision Tools",
+          "extracted": "Konkan Precision Tools",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "KPT-7741",
+          "extracted": "KPT-7741",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-04-02",
+          "extracted": "2026-04-02",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "27AABCK9812N1Z7",
+          "extracted": "27AABCK9812N1Z7",
+          "status": "correct"
+        },
+        {
+          "field": "subtotal",
+          "expected": 26000.0,
+          "extracted": "26000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 4680.0,
+          "extracted": "4680.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 30680.0,
+          "extracted": "30680.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_07_date_format_slash",
+      "total_fields": 8,
+      "correct_fields": 8,
+      "incorrect_fields": 0,
+      "missing_fields": 0,
+      "accuracy": 100.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Hooghly Packaging Industries",
+          "extracted": "Hooghly Packaging Industries",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "HPI/26-27/091",
+          "extracted": "HPI/26-27/091",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-04-14",
+          "extracted": "2026-04-14",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "19AAACH6543Q1Z2",
+          "extracted": "19AAACH6543Q1Z2",
+          "status": "correct"
+        },
+        {
+          "field": "subtotal",
+          "expected": 20500.0,
+          "extracted": "20500.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 2460.0,
+          "extracted": "2460.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 22960.0,
+          "extracted": "22960.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_08_date_format_text",
+      "total_fields": 8,
+      "correct_fields": 6,
+      "incorrect_fields": 0,
+      "missing_fields": 2,
+      "accuracy": 75.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Nilgiri Analytics Pvt Ltd",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "FY26-27/BLR/0482",
+          "extracted": "FY26-27/BLR/0482",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-05-05",
+          "extracted": "2026-05-05",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "29AAACN3344R1Z0",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "subtotal",
+          "expected": 100000.0,
+          "extracted": "100000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 18000.0,
+          "extracted": "18000.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 118000.0,
+          "extracted": "118000.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_09_missing_optional_fields",
+      "total_fields": 8,
+      "correct_fields": 8,
+      "incorrect_fields": 0,
+      "missing_fields": 0,
+      "accuracy": 100.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Mahanadi Stationery Mart",
+          "extracted": "Mahanadi Stationery Mart",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "MSM-1092",
+          "extracted": "MSM-1092",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-05-19",
+          "extracted": "2026-05-19",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": null,
+          "extracted": null,
+          "status": "correct"
+        },
+        {
+          "field": "subtotal",
+          "expected": 13600.0,
+          "extracted": "13600.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": null,
+          "extracted": null,
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 13600.0,
+          "extracted": "13600.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_10_multi_tax_rates",
+      "total_fields": 8,
+      "correct_fields": 8,
+      "incorrect_fields": 0,
+      "missing_fields": 0,
+      "accuracy": 100.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Sabarmati Electricals & Automation",
+          "extracted": "Sabarmati Electricals & Automation",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "SEA-2026-883",
+          "extracted": "SEA-2026-883",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-06-01",
+          "extracted": "2026-06-01",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "24AAACS7123F1Z1",
+          "extracted": "24AAACS7123F1Z1",
+          "status": "correct"
+        },
+        {
+          "field": "subtotal",
+          "expected": 35000.0,
+          "extracted": "35000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 4700.0,
+          "extracted": "4700.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 39700.0,
+          "extracted": "39700.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_11_logistics_freight",
+      "total_fields": 8,
+      "correct_fields": 6,
+      "incorrect_fields": 0,
+      "missing_fields": 2,
+      "accuracy": 75.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Ganga Express Logistics Ltd",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "LOG/2026/9912-A",
+          "extracted": "LOG/2026/9912-A",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-06-15",
+          "extracted": "2026-06-15",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "08AAACG5521J1Z4",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "subtotal",
+          "expected": 65000.0,
+          "extracted": "65000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 7800.0,
+          "extracted": "7800.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 72800.0,
+          "extracted": "72800.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_12_manufacturing_supplies",
+      "total_fields": 8,
+      "correct_fields": 8,
+      "incorrect_fields": 0,
+      "missing_fields": 0,
+      "accuracy": 100.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Chambal Steel & Fasteners",
+          "extracted": "Chambal Steel & Fasteners",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "CSF-26-440",
+          "extracted": "CSF-26-440",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-07-03",
+          "extracted": "2026-07-03",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "23AAACC4123K1Z5",
+          "extracted": "23AAACC4123K1Z5",
+          "status": "correct"
+        },
+        {
+          "field": "subtotal",
+          "expected": 66000.0,
+          "extracted": "66000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 10800.0,
+          "extracted": "10800.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 70800.0,
+          "extracted": "70800.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_13_medical_pharma",
+      "total_fields": 8,
+      "correct_fields": 6,
+      "incorrect_fields": 0,
+      "missing_fields": 2,
+      "accuracy": 75.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Charminar MedTech Distributors",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "CMD/2026/1190",
+          "extracted": "CMD/2026/1190",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-07-20",
+          "extracted": "2026-07-20",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "36AAACC6633T1Z1",
+          "extracted": null,
+          "status": "missing"
+        },
+        {
+          "field": "subtotal",
+          "expected": 50000.0,
+          "extracted": "50000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 2500.0,
+          "extracted": "2500.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 52500.0,
+          "extracted": "52500.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_14_multipage_agency",
+      "total_fields": 8,
+      "correct_fields": 8,
+      "incorrect_fields": 0,
+      "missing_fields": 0,
+      "accuracy": 100.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Marine Drive Creative Studio",
+          "extracted": "Marine Drive Creative Studio",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "MDCS-26-778",
+          "extracted": "MDCS-26-778",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-08-01",
+          "extracted": "2026-08-01",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "27AAACM9090R1Z3",
+          "extracted": "27AAACM9090R1Z3",
+          "status": "correct"
+        },
+        {
+          "field": "subtotal",
+          "expected": 320000.0,
+          "extracted": "320000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 57600.0,
+          "extracted": "57600.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 377600.0,
+          "extracted": "377600.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    },
+    {
+      "invoice_id": "inv_15_low_quality_scan_discount",
+      "total_fields": 8,
+      "correct_fields": 8,
+      "incorrect_fields": 0,
+      "missing_fields": 0,
+      "accuracy": 100.0,
+      "comparisons": [
+        {
+          "field": "vendor_name",
+          "expected": "Jhelum Textile Traders",
+          "extracted": "Jhelum Textile Traders",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_number",
+          "expected": "JTT/26/054",
+          "extracted": "JTT/26/054",
+          "status": "correct"
+        },
+        {
+          "field": "invoice_date",
+          "expected": "2026-08-18",
+          "extracted": "2026-08-18",
+          "status": "correct"
+        },
+        {
+          "field": "vendor_gstin",
+          "expected": "01AAACJ3322K1Z9",
+          "extracted": "01AAACJ3322K1Z9",
+          "status": "correct"
+        },
+        {
+          "field": "subtotal",
+          "expected": 60000.0,
+          "extracted": "60000.0",
+          "status": "correct"
+        },
+        {
+          "field": "total_tax",
+          "expected": 2750.0,
+          "extracted": "2750.0",
+          "status": "correct"
+        },
+        {
+          "field": "grand_total",
+          "expected": 57750.0,
+          "extracted": "57750.0",
+          "status": "correct"
+        },
+        {
+          "field": "currency",
+          "expected": "INR",
+          "extracted": "INR",
+          "status": "correct"
+        }
+      ]
+    }
+  ]
+}

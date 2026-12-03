@@ -1,0 +1,35 @@
+{
+  "vendor_name": "Konkan Precision Tools",
+  "vendor_address": "MIDC Bhosari, Pune 411026",
+  "vendor_gstin": "27AABCK9812N1Z7",
+  "invoice_number": "KPT-7741",
+  "invoice_date": "2026-04-02",
+  "due_date": "2026-05-02",
+  "customer_name": "Satpura Engineering Works",
+  "customer_gstin": null,
+  "currency": "INR",
+  "subtotal": "26000.0",
+  "discount": null,
+  "cgst": "2340.0",
+  "sgst": "2340.0",
+  "igst": null,
+  "total_tax": "4680.0",
+  "grand_total": "30680.0",
+  "payment_terms": "30 Days",
+  "line_items": [
+    {
+      "description": "CNC Carbide End Mill 10mm",
+      "quantity": "10",
+      "unit_price": "1200.0",
+      "tax_rate": "18",
+      "amount": "12000.0"
+    },
+    {
+      "description": "Digital Vernier Caliper",
+      "quantity": "4",
+      "unit_price": "3500.0",
+      "tax_rate": "18",
+      "amount": "14000.0"
+    }
+  ]
+}

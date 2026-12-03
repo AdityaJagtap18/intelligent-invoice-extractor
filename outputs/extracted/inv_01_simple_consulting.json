@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Kaveri Advisory Services",
+  "vendor_address": "14 MG Road, Bengaluru, Karnataka 560001",
+  "vendor_gstin": null,
+  "invoice_number": "KAS-2026-001",
+  "invoice_date": "2026-01-10",
+  "due_date": "2026-01-25",
+  "customer_name": "Deccan Retail Pvt Ltd",
+  "customer_gstin": null,
+  "currency": "INR",
+  "subtotal": "45000.0",
+  "discount": null,
+  "cgst": null,
+  "sgst": null,
+  "igst": null,
+  "total_tax": null,
+  "grand_total": "45000.0",
+  "payment_terms": "Net 15",
+  "line_items": [
+    {
+      "description": "Strategy Consulting Retainer",
+      "quantity": "1",
+      "unit_price": "45000.0",
+      "tax_rate": null,
+      "amount": "45000.0"
+    }
+  ]
+}

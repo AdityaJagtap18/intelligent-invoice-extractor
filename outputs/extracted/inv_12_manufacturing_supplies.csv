@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+Chambal Steel & Fasteners,"Industrial Area, Indore 452010",23AAACC4123K1Z5,CSF-26-440,2026-07-03,2026-08-02,Narmada Agro Equipments,23AAACN2211P1Z2,INR,66000.0,6000.0,5400.0,5400.0,,10800.0,70800.0,30 Days,3

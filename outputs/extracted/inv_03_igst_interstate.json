@@ -1,0 +1,42 @@
+{
+  "vendor_name": null,
+  "vendor_address": null,
+  "vendor_gstin": null,
+  "invoice_number": "IDS-IGST-26-089",
+  "invoice_date": "2026-02-18",
+  "due_date": "2026-03-20",
+  "customer_name": "Malabar Exports Pvt Ltd",
+  "customer_gstin": "32AAACM5501P1Z1",
+  "currency": "INR",
+  "subtotal": "120000.0",
+  "discount": null,
+  "cgst": null,
+  "sgst": null,
+  "igst": "21600.0",
+  "total_tax": "21600.0",
+  "grand_total": "141600.0",
+  "payment_terms": "30 Days",
+  "line_items": [
+    {
+      "description": "ERP Annual License",
+      "quantity": "1",
+      "unit_price": "80000.0",
+      "tax_rate": "18",
+      "amount": "80000.0"
+    },
+    {
+      "description": "Data Migration Service",
+      "quantity": "1",
+      "unit_price": "25000.0",
+      "tax_rate": "18",
+      "amount": "25000.0"
+    },
+    {
+      "description": "API Gateway Connector",
+      "quantity": "2",
+      "unit_price": "7500.0",
+      "tax_rate": "18",
+      "amount": "15000.0"
+    }
+  ]
+}

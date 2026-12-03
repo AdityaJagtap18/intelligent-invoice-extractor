@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+Sabarmati Electricals & Automation,"Naroda GIDC, Ahmedabad 382330",24AAACS7123F1Z1,SEA-2026-883,2026-06-01,2026-07-01,Kutch Solar Energy Pvt Ltd,24AAACK6111G1Z9,INR,35000.0,,2350.0,2350.0,,4700.0,39700.0,Net 30,3

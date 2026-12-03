@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+Konkan Precision Tools,"MIDC Bhosari, Pune 411026",27AABCK9812N1Z7,KPT-7741,2026-04-02,2026-05-02,Satpura Engineering Works,,INR,26000.0,,2340.0,2340.0,,4680.0,30680.0,30 Days,2

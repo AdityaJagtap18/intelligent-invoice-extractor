@@ -1,0 +1,2 @@
+vendor_name,vendor_address,vendor_gstin,invoice_number,invoice_date,due_date,customer_name,customer_gstin,currency,subtotal,discount,cgst,sgst,igst,total_tax,grand_total,payment_terms,line_item_count
+,,,LOG/2026/9912-A,2026-06-15,2026-06-30,Marwar Handicrafts,08AAACM8899D1Z7,INR,65000.0,,3900.0,3900.0,,7800.0,72800.0,Net 15,3

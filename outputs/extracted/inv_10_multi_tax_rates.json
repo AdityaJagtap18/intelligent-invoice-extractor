@@ -1,0 +1,42 @@
+{
+  "vendor_name": "Sabarmati Electricals & Automation",
+  "vendor_address": "Naroda GIDC, Ahmedabad 382330",
+  "vendor_gstin": "24AAACS7123F1Z1",
+  "invoice_number": "SEA-2026-883",
+  "invoice_date": "2026-06-01",
+  "due_date": "2026-07-01",
+  "customer_name": "Kutch Solar Energy Pvt Ltd",
+  "customer_gstin": "24AAACK6111G1Z9",
+  "currency": "INR",
+  "subtotal": "35000.0",
+  "discount": null,
+  "cgst": "2350.0",
+  "sgst": "2350.0",
+  "igst": null,
+  "total_tax": "4700.0",
+  "grand_total": "39700.0",
+  "payment_terms": "Net 30",
+  "line_items": [
+    {
+      "description": "Solar DC Cable 4sqmm (100m)",
+      "quantity": "5",
+      "unit_price": "4000.0",
+      "tax_rate": "18",
+      "amount": "20000.0"
+    },
+    {
+      "description": "MC4 Connector Pair",
+      "quantity": "50",
+      "unit_price": "100.0",
+      "tax_rate": "12",
+      "amount": "5000.0"
+    },
+    {
+      "description": "Earthing Kit Copper",
+      "quantity": "4",
+      "unit_price": "2500.0",
+      "tax_rate": "5",
+      "amount": "10000.0"
+    }
+  ]
+}

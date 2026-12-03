@@ -1,0 +1,1010 @@
+{
+  "inv_01_simple_consulting": {
+    "vendor_name": "Kaveri Advisory Services",
+    "vendor_address": "14 MG Road, Bengaluru, Karnataka 560001",
+    "vendor_gstin": null,
+    "invoice_number": "KAS-2026-001",
+    "invoice_date": "2026-01-10",
+    "due_date": "2026-01-25",
+    "customer_name": "Deccan Retail Pvt Ltd",
+    "customer_gstin": null,
+    "currency": "INR",
+    "subtotal": 45000.0,
+    "discount": null,
+    "cgst": null,
+    "sgst": null,
+    "igst": null,
+    "total_tax": null,
+    "grand_total": 45000.0,
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Strategy Consulting Retainer",
+        "quantity": 1,
+        "unit_price": 45000.0,
+        "tax_rate": null,
+        "amount": 45000.0
+      }
+    ]
+  },
+  "inv_02_gst_it_services": {
+    "vendor_name": "Sahyadri Cloud Technologies Pvt Ltd",
+    "vendor_address": "Plot 22, Hinjewadi Phase 2, Pune 411057",
+    "vendor_gstin": "27AABCS1429B1Z5",
+    "invoice_number": "SCT/2026/0142",
+    "invoice_date": "2026-02-05",
+    "due_date": "2026-03-07",
+    "customer_name": "Narmada FinTech Ltd",
+    "customer_gstin": "27AAACN8821K1Z2",
+    "currency": "INR",
+    "subtotal": 65000.0,
+    "discount": null,
+    "cgst": 5850.0,
+    "sgst": 5850.0,
+    "igst": null,
+    "total_tax": 11700.0,
+    "grand_total": 76700.0,
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Managed Kubernetes Cluster",
+        "quantity": 2,
+        "unit_price": 18000.0,
+        "tax_rate": 18,
+        "amount": 36000.0
+      },
+      {
+        "description": "PostgreSQL HA Hosting",
+        "quantity": 1,
+        "unit_price": 14000.0,
+        "tax_rate": 18,
+        "amount": 14000.0
+      },
+      {
+        "description": "24x7 DevOps Support",
+        "quantity": 10,
+        "unit_price": 1500.0,
+        "tax_rate": 18,
+        "amount": 15000.0
+      }
+    ]
+  },
+  "inv_03_igst_interstate": {
+    "vendor_name": "Indus Data Systems Pvt Ltd",
+    "vendor_address": "Sector 62, Noida, Uttar Pradesh 201309",
+    "vendor_gstin": "09AAACI4412M1Z8",
+    "invoice_number": "IDS-IGST-26-089",
+    "invoice_date": "2026-02-18",
+    "due_date": "2026-03-20",
+    "customer_name": "Malabar Exports Pvt Ltd",
+    "customer_gstin": "32AAACM5501P1Z1",
+    "currency": "INR",
+    "subtotal": 120000.0,
+    "discount": null,
+    "cgst": null,
+    "sgst": null,
+    "igst": 21600.0,
+    "total_tax": 21600.0,
+    "grand_total": 141600.0,
+    "payment_terms": "30 Days",
+    "line_items": [
+      {
+        "description": "ERP Annual License",
+        "quantity": 1,
+        "unit_price": 80000.0,
+        "tax_rate": 18,
+        "amount": 80000.0
+      },
+      {
+        "description": "Data Migration Service",
+        "quantity": 1,
+        "unit_price": 25000.0,
+        "tax_rate": 18,
+        "amount": 25000.0
+      },
+      {
+        "description": "API Gateway Connector",
+        "quantity": 2,
+        "unit_price": 7500.0,
+        "tax_rate": 18,
+        "amount": 15000.0
+      }
+    ]
+  },
+  "inv_04_discount_hardware": {
+    "vendor_name": "Vindhya Office Systems",
+    "vendor_address": "42 Nehru Place, New Delhi 110019",
+    "vendor_gstin": "07AAACV3210D1Z9",
+    "invoice_number": "VOS/26/331",
+    "invoice_date": "2026-03-01",
+    "due_date": "2026-03-16",
+    "customer_name": "Aravalli Legal LLP",
+    "customer_gstin": "07AABFA9012L1Z4",
+    "currency": "INR",
+    "subtotal": 225000.0,
+    "discount": 15000.0,
+    "cgst": 18900.0,
+    "sgst": 18900.0,
+    "igst": null,
+    "total_tax": 37800.0,
+    "grand_total": 247800.0,
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Business Laptop 14-inch",
+        "quantity": 3,
+        "unit_price": 55000.0,
+        "tax_rate": 18,
+        "amount": 165000.0
+      },
+      {
+        "description": "USB-C Docking Station",
+        "quantity": 3,
+        "unit_price": 8000.0,
+        "tax_rate": 18,
+        "amount": 24000.0
+      },
+      {
+        "description": "27-inch IPS Monitor",
+        "quantity": 2,
+        "unit_price": 18000.0,
+        "tax_rate": 18,
+        "amount": 36000.0
+      }
+    ]
+  },
+  "inv_05_multipage_enterprise": {
+    "vendor_name": "Coromandel Enterprise Software Ltd",
+    "vendor_address": "Tidel Park, Taramani, Chennai 600113",
+    "vendor_gstin": "33AAACC7788E1Z6",
+    "invoice_number": "CES-ENT-2026-504",
+    "invoice_date": "2026-03-12",
+    "due_date": "2026-04-11",
+    "customer_name": "Godavari Textiles Ltd",
+    "customer_gstin": "36AAACG1122H1Z3",
+    "currency": "INR",
+    "subtotal": 700000.0,
+    "discount": 20000.0,
+    "cgst": null,
+    "sgst": null,
+    "igst": 122400.0,
+    "total_tax": 122400.0,
+    "grand_total": 802400.0,
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Enterprise Module #1 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #2 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #3 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #4 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #5 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #6 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #7 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #8 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #9 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #10 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #11 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #12 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #13 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #14 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #15 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #16 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #17 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #18 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #19 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #20 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #21 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #22 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #23 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #24 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #25 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #26 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #27 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #28 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #29 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #30 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #31 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #32 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #33 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #34 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "Enterprise Module #35 Annual Seat",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      }
+    ]
+  },
+  "inv_06_low_quality_scan": {
+    "vendor_name": "Konkan Precision Tools",
+    "vendor_address": "MIDC Bhosari, Pune 411026",
+    "vendor_gstin": "27AABCK9812N1Z7",
+    "invoice_number": "KPT-7741",
+    "invoice_date": "2026-04-02",
+    "due_date": "2026-05-02",
+    "customer_name": "Satpura Engineering Works",
+    "customer_gstin": null,
+    "currency": "INR",
+    "subtotal": 26000.0,
+    "discount": null,
+    "cgst": 2340.0,
+    "sgst": 2340.0,
+    "igst": null,
+    "total_tax": 4680.0,
+    "grand_total": 30680.0,
+    "payment_terms": "30 Days",
+    "line_items": [
+      {
+        "description": "CNC Carbide End Mill 10mm",
+        "quantity": 10,
+        "unit_price": 1200.0,
+        "tax_rate": 18,
+        "amount": 12000.0
+      },
+      {
+        "description": "Digital Vernier Caliper",
+        "quantity": 4,
+        "unit_price": 3500.0,
+        "tax_rate": 18,
+        "amount": 14000.0
+      }
+    ]
+  },
+  "inv_07_date_format_slash": {
+    "vendor_name": "Hooghly Packaging Industries",
+    "vendor_address": "Salt Lake Sector V, Kolkata 700091",
+    "vendor_gstin": "19AAACH6543Q1Z2",
+    "invoice_number": "HPI/26-27/091",
+    "invoice_date": "2026-04-14",
+    "due_date": null,
+    "customer_name": "Brahmaputra Tea Co",
+    "customer_gstin": null,
+    "currency": "INR",
+    "subtotal": 20500.0,
+    "discount": null,
+    "cgst": null,
+    "sgst": null,
+    "igst": 2460.0,
+    "total_tax": 2460.0,
+    "grand_total": 22960.0,
+    "payment_terms": "Due on Receipt",
+    "line_items": [
+      {
+        "description": "Corrugated Boxes 5-Ply",
+        "quantity": 500,
+        "unit_price": 32.0,
+        "tax_rate": 12,
+        "amount": 16000.0
+      },
+      {
+        "description": "BOPP Packing Tape Rolls",
+        "quantity": 100,
+        "unit_price": 45.0,
+        "tax_rate": 12,
+        "amount": 4500.0
+      }
+    ]
+  },
+  "inv_08_date_format_text": {
+    "vendor_name": "Nilgiri Analytics Pvt Ltd",
+    "vendor_address": "Indiranagar 100ft Rd, Bengaluru 560038",
+    "vendor_gstin": "29AAACN3344R1Z0",
+    "invoice_number": "FY26-27/BLR/0482",
+    "invoice_date": "2026-05-05",
+    "due_date": "2026-06-04",
+    "customer_name": "Cauvery Dairy Foods",
+    "customer_gstin": "29AAACC9012B1Z8",
+    "currency": "INR",
+    "subtotal": 100000.0,
+    "discount": null,
+    "cgst": 9000.0,
+    "sgst": 9000.0,
+    "igst": null,
+    "total_tax": 18000.0,
+    "grand_total": 118000.0,
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "BI Dashboard Implementation",
+        "quantity": 1,
+        "unit_price": 75000.0,
+        "tax_rate": 18,
+        "amount": 75000.0
+      },
+      {
+        "description": "SQL Warehouse Optimization",
+        "quantity": 1,
+        "unit_price": 25000.0,
+        "tax_rate": 18,
+        "amount": 25000.0
+      }
+    ]
+  },
+  "inv_09_missing_optional_fields": {
+    "vendor_name": "Mahanadi Stationery Mart",
+    "vendor_address": null,
+    "vendor_gstin": null,
+    "invoice_number": "MSM-1092",
+    "invoice_date": "2026-05-19",
+    "due_date": null,
+    "customer_name": "Kalinga Public School",
+    "customer_gstin": null,
+    "currency": "INR",
+    "subtotal": 13600.0,
+    "discount": null,
+    "cgst": null,
+    "sgst": null,
+    "igst": null,
+    "total_tax": null,
+    "grand_total": 13600.0,
+    "payment_terms": null,
+    "line_items": [
+      {
+        "description": "A4 Copier Paper 75GSM (Ream)",
+        "quantity": 40,
+        "unit_price": 260.0,
+        "tax_rate": null,
+        "amount": 10400.0
+      },
+      {
+        "description": "Whiteboard Markers Box",
+        "quantity": 10,
+        "unit_price": 320.0,
+        "tax_rate": null,
+        "amount": 3200.0
+      }
+    ]
+  },
+  "inv_10_multi_tax_rates": {
+    "vendor_name": "Sabarmati Electricals & Automation",
+    "vendor_address": "Naroda GIDC, Ahmedabad 382330",
+    "vendor_gstin": "24AAACS7123F1Z1",
+    "invoice_number": "SEA-2026-883",
+    "invoice_date": "2026-06-01",
+    "due_date": "2026-07-01",
+    "customer_name": "Kutch Solar Energy Pvt Ltd",
+    "customer_gstin": "24AAACK6111G1Z9",
+    "currency": "INR",
+    "subtotal": 35000.0,
+    "discount": null,
+    "cgst": 2350.0,
+    "sgst": 2350.0,
+    "igst": null,
+    "total_tax": 4700.0,
+    "grand_total": 39700.0,
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Solar DC Cable 4sqmm (100m)",
+        "quantity": 5,
+        "unit_price": 4000.0,
+        "tax_rate": 18,
+        "amount": 20000.0
+      },
+      {
+        "description": "MC4 Connector Pair",
+        "quantity": 50,
+        "unit_price": 100.0,
+        "tax_rate": 12,
+        "amount": 5000.0
+      },
+      {
+        "description": "Earthing Kit Copper",
+        "quantity": 4,
+        "unit_price": 2500.0,
+        "tax_rate": 5,
+        "amount": 10000.0
+      }
+    ]
+  },
+  "inv_11_logistics_freight": {
+    "vendor_name": "Ganga Express Logistics Ltd",
+    "vendor_address": "Transport Nagar, Jaipur 302003",
+    "vendor_gstin": "08AAACG5521J1Z4",
+    "invoice_number": "LOG/2026/9912-A",
+    "invoice_date": "2026-06-15",
+    "due_date": "2026-06-30",
+    "customer_name": "Marwar Handicrafts",
+    "customer_gstin": "08AAACM8899D1Z7",
+    "currency": "INR",
+    "subtotal": 65000.0,
+    "discount": null,
+    "cgst": 3900.0,
+    "sgst": 3900.0,
+    "igst": null,
+    "total_tax": 7800.0,
+    "grand_total": 72800.0,
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "FTL Freight Jaipur to Mumbai",
+        "quantity": 2,
+        "unit_price": 28000.0,
+        "tax_rate": 12,
+        "amount": 56000.0
+      },
+      {
+        "description": "Loading & Unloading Charges",
+        "quantity": 2,
+        "unit_price": 3500.0,
+        "tax_rate": 12,
+        "amount": 7000.0
+      },
+      {
+        "description": "Transit Insurance Fee",
+        "quantity": 1,
+        "unit_price": 2000.0,
+        "tax_rate": 12,
+        "amount": 2000.0
+      }
+    ]
+  },
+  "inv_12_manufacturing_supplies": {
+    "vendor_name": "Chambal Steel & Fasteners",
+    "vendor_address": "Industrial Area, Indore 452010",
+    "vendor_gstin": "23AAACC4123K1Z5",
+    "invoice_number": "CSF-26-440",
+    "invoice_date": "2026-07-03",
+    "due_date": "2026-08-02",
+    "customer_name": "Narmada Agro Equipments",
+    "customer_gstin": "23AAACN2211P1Z2",
+    "currency": "INR",
+    "subtotal": 66000.0,
+    "discount": 6000.0,
+    "cgst": 5400.0,
+    "sgst": 5400.0,
+    "igst": null,
+    "total_tax": 10800.0,
+    "grand_total": 70800.0,
+    "payment_terms": "30 Days",
+    "line_items": [
+      {
+        "description": "SS304 Hex Bolts M12 (Box of 100)",
+        "quantity": 15,
+        "unit_price": 1200.0,
+        "tax_rate": 18,
+        "amount": 18000.0
+      },
+      {
+        "description": "MS Angle Iron 50x50x6mm (6m)",
+        "quantity": 20,
+        "unit_price": 2100.0,
+        "tax_rate": 18,
+        "amount": 42000.0
+      },
+      {
+        "description": "Welding Electrodes 3.15mm",
+        "quantity": 10,
+        "unit_price": 600.0,
+        "tax_rate": 18,
+        "amount": 6000.0
+      }
+    ]
+  },
+  "inv_13_medical_pharma": {
+    "vendor_name": "Charminar MedTech Distributors",
+    "vendor_address": "Banjara Hills, Hyderabad 500034",
+    "vendor_gstin": "36AAACC6633T1Z1",
+    "invoice_number": "CMD/2026/1190",
+    "invoice_date": "2026-07-20",
+    "due_date": "2026-08-19",
+    "customer_name": "Sunrise Specialty Clinic",
+    "customer_gstin": "36AAACS7711M1Z8",
+    "currency": "INR",
+    "subtotal": 50000.0,
+    "discount": null,
+    "cgst": 1250.0,
+    "sgst": 1250.0,
+    "igst": null,
+    "total_tax": 2500.0,
+    "grand_total": 52500.0,
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Surgical Nitrile Gloves (Box 100)",
+        "quantity": 50,
+        "unit_price": 400.0,
+        "tax_rate": 5,
+        "amount": 20000.0
+      },
+      {
+        "description": "Digital Blood Pressure Monitor",
+        "quantity": 10,
+        "unit_price": 2200.0,
+        "tax_rate": 5,
+        "amount": 22000.0
+      },
+      {
+        "description": "Pulse Oximeter Fingertip",
+        "quantity": 16,
+        "unit_price": 500.0,
+        "tax_rate": 5,
+        "amount": 8000.0
+      }
+    ]
+  },
+  "inv_14_multipage_agency": {
+    "vendor_name": "Marine Drive Creative Studio",
+    "vendor_address": "Nariman Point, Mumbai 400021",
+    "vendor_gstin": "27AAACM9090R1Z3",
+    "invoice_number": "MDCS-26-778",
+    "invoice_date": "2026-08-01",
+    "due_date": "2026-08-31",
+    "customer_name": "Konkan Resorts Ltd",
+    "customer_gstin": "27AAACK4455S1Z6",
+    "currency": "INR",
+    "subtotal": 320000.0,
+    "discount": null,
+    "cgst": 28800.0,
+    "sgst": 28800.0,
+    "igst": null,
+    "total_tax": 57600.0,
+    "grand_total": 377600.0,
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Campaign Deliverable Phase 1",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 2",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 3",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 4",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 5",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 6",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 7",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 8",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 9",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 10",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 11",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 12",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 13",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 14",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 15",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 16",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 17",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 18",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 19",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 20",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 21",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 22",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 23",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 24",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 25",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 26",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 27",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 28",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 29",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 30",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 31",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      },
+      {
+        "description": "Campaign Deliverable Phase 32",
+        "quantity": 1,
+        "unit_price": 10000.0,
+        "tax_rate": 18,
+        "amount": 10000.0
+      }
+    ]
+  },
+  "inv_15_low_quality_scan_discount": {
+    "vendor_name": "Jhelum Textile Traders",
+    "vendor_address": "Residency Road, Srinagar 190001",
+    "vendor_gstin": "01AAACJ3322K1Z9",
+    "invoice_number": "JTT/26/054",
+    "invoice_date": "2026-08-18",
+    "due_date": "2026-09-17",
+    "customer_name": "Himalayan Boutique",
+    "customer_gstin": null,
+    "currency": "INR",
+    "subtotal": 60000.0,
+    "discount": 5000.0,
+    "cgst": null,
+    "sgst": null,
+    "igst": 2750.0,
+    "total_tax": 2750.0,
+    "grand_total": 57750.0,
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Pashmina Wool Shawl Lot A",
+        "quantity": 10,
+        "unit_price": 4500.0,
+        "tax_rate": 5,
+        "amount": 45000.0
+      },
+      {
+        "description": "Embroidered Cushion Covers",
+        "quantity": 25,
+        "unit_price": 600.0,
+        "tax_rate": 5,
+        "amount": 15000.0
+      }
+    ]
+  }
+}
